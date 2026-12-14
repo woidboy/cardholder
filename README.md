@@ -58,8 +58,10 @@ flatpak-builder --user --install --force-clean build-dir build-aux/flatpak/io.gi
 flatpak run io.github.woidboy.Cardholder
 ```
 
-For the phone (aarch64), the easiest route is CI: every push builds `cardholder-aarch64.flatpak`
-as a workflow artifact. Copy it to the phone and run `flatpak install cardholder-aarch64.flatpak`.
+Cardholder is built for aarch64 (Linux phones) only. The easiest route is CI: every push builds
+`cardholder-aarch64.flatpak` as a workflow artifact. Copy it to the phone and run
+`flatpak install cardholder-aarch64.flatpak`. To build on the phone itself, use the
+`flatpak-builder` command above.
 
 The sandbox needs no filesystem or device permissions. Files go through the file chooser portal,
 and the camera goes through the camera portal. The portal hands over a PipeWire connection, and PipeWire
@@ -77,7 +79,8 @@ Check with `pw-cli ls Node | grep -B2 -A8 libcamera`. If GNOME Snapshot shows th
 - [ ] Retake screenshots on the real app (Flathub prefers them without window controls; a phone screenshot is ideal)
 - [ ] `flatpak run --command=flatpak-builder-lint org.flatpak.Builder manifest build-aux/flatpak/*.json`
 - [ ] `flatpak run --command=flatpak-builder-lint org.flatpak.Builder repo repo`
-- [ ] Fork [flathub/flathub](https://github.com/flathub/flathub), branch from `new-pr`, add the manifest and `python3-modules.json`.
+- [ ] Fork [flathub/flathub](https://github.com/flathub/flathub), branch from `new-pr`, add the manifest, `python3-modules.json`
+      and `flathub.json` (limits the build to aarch64; say in the PR that the app targets Linux phones).
       In the submitted manifest, replace the `"type": "dir"` source with
       `{"type": "git", "url": "https://github.com/<user>/cardholder.git", "tag": "v0.1.0", "commit": "<sha>"}`
 - [ ] Open the PR against `new-pr` and follow the review
