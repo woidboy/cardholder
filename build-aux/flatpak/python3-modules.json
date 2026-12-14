@@ -1,0 +1,78 @@
+{
+  "name": "python3-modules",
+  "buildsystem": "simple",
+  "build-commands": [],
+  "modules": [
+    {
+      "name": "python3-zxing-cpp",
+      "buildsystem": "simple",
+      "build-options": {
+        "env": { "CMAKE_BUILD_PARALLEL_LEVEL": "$FLATPAK_BUILDER_N_JOBS" }
+      },
+      "build-commands": [
+        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} zxing-cpp"
+      ],
+      "sources": [
+        {
+          "type": "file",
+          "url": "https://files.pythonhosted.org/packages/80/fc/313ba987568ca1570b710ed9b1c55939586b60af6bca66582b6fd0177ef3/zxing_cpp-3.2.2.tar.gz",
+          "sha256": "bf36676ab13f5c9f084ade185b9bdafd590f7a88eba9f3aec56f1c61483d303f"
+        },
+        {
+          "type": "file",
+          "url": "https://files.pythonhosted.org/packages/ef/af/0f9dd5185438dabd0ef8e0b9dd449aa486259a46678f0f4ddbaee8a17203/scikit_build_core-1.2.0-py3-none-any.whl",
+          "sha256": "f9f39809abdf23995bd146995da80372d5304ab74cda4adce2b5ef2d19d114a5"
+        },
+        {
+          "type": "file",
+          "url": "https://files.pythonhosted.org/packages/f1/d9/7fb5aa316bc299258e68c73ba3bddbc499654a07f151cba08f6153988714/pathspec-1.1.1-py3-none-any.whl",
+          "sha256": "a00ce642f577bf7f473932318056212bc4f8bfdf53128c78bbd5af0b9b20b189"
+        },
+        {
+          "type": "file",
+          "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+          "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+        },
+        {
+          "type": "file",
+          "url": "https://files.pythonhosted.org/packages/36/c1/6fd56f7a02a478d54a1a3e6000eccd34b446b1c45cbf0d002fe5d2937126/nanobind-3.1.0-py3-none-any.whl",
+          "sha256": "96984dbe8154ffb86e653b1b60aaeed6985c710c5e75ad0279eb87943c66292d"
+        },
+        {
+          "type": "file",
+          "url": "https://files.pythonhosted.org/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl",
+          "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+        }
+      ]
+    },
+    {
+      "name": "python3-pyzipper",
+      "buildsystem": "simple",
+      "build-commands": [
+        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} pyzipper"
+      ],
+      "sources": [
+        {
+          "type": "file",
+          "url": "https://files.pythonhosted.org/packages/1e/9a/db7b20df854ea3a7f25ee9d7bc31ff3ecce085843bcf4c06bd9c1dcc34e0/pyzipper-0.4.0-py3-none-any.whl",
+          "sha256": "aa7b8a0fe741d67aac36ead85f6e735af107b72f84e0775f2ed565fc0d3a2f02"
+        },
+        {
+          "type": "file",
+          "url": "https://files.pythonhosted.org/packages/f3/c2/f5855412372e47d635599a97c00cfcf9fc40accac9436a11bf9ded19f859/pycryptodomex-3.24.2.tar.gz",
+          "sha256": "e4dbc29e2575365d15e272f769329106277649aea081e2119cf43d66950f8f8f"
+        },
+        {
+          "type": "file",
+          "url": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl",
+          "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+        },
+        {
+          "type": "file",
+          "url": "https://files.pythonhosted.org/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl",
+          "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+        }
+      ]
+    }
+  ]
+}

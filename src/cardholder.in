@@ -1,0 +1,22 @@
+#!@PYTHON@
+# SPDX-License-Identifier: GPL-3.0-or-later
+import gettext
+import locale
+import signal
+import sys
+
+sys.path.insert(1, '@pkgdatadir@')
+signal.signal(signal.SIGINT, signal.SIG_DFL)
+
+localedir = '@localedir@'
+try:
+    locale.bindtextdomain('cardholder', localedir)
+    locale.textdomain('cardholder')
+except AttributeError:  # not available on every libc
+    pass
+gettext.bindtextdomain('cardholder', localedir)
+gettext.textdomain('cardholder')
+
+if __name__ == '__main__':
+    from cardholder import main
+    sys.exit(main.main())

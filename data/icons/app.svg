@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26a269"/><stop offset="1" stop-color="#1c7c50"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff7800"/><stop offset="1" stop-color="#e66100"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3584e4"/><stop offset="1" stop-color="#1a5fb4"/>
+    </linearGradient>
+  </defs>
+  <!-- shadow -->
+  <rect x="14" y="40" width="100" height="72" rx="10" fill="#000" opacity="0.15"/>
+  <!-- back cards -->
+  <rect x="22" y="14" width="88" height="58" rx="9" fill="url(#back)" transform="rotate(-8 66 43)"/>
+  <rect x="18" y="24" width="92" height="60" rx="9" fill="url(#mid)" transform="rotate(-3 64 54)"/>
+  <!-- front card -->
+  <rect x="12" y="36" width="104" height="72" rx="10" fill="url(#front)"/>
+  <rect x="12" y="102" width="104" height="6" rx="3" fill="#1c4f91" opacity="0.6"/>
+  <!-- white barcode panel -->
+  <rect x="22" y="58" width="84" height="38" rx="5" fill="#fff"/>
+  <g fill="#241f31">
+    <rect x="29" y="64" width="3" height="26"/><rect x="34" y="64" width="2" height="26"/>
+    <rect x="39" y="64" width="5" height="26"/><rect x="46" y="64" width="2" height="26"/>
+    <rect x="51" y="64" width="3" height="26"/><rect x="57" y="64" width="2" height="26"/>
+    <rect x="61" y="64" width="5" height="26"/><rect x="68" y="64" width="2" height="26"/>
+    <rect x="72" y="64" width="3" height="26"/><rect x="78" y="64" width="2" height="26"/>
+    <rect x="82" y="64" width="5" height="26"/><rect x="89" y="64" width="2" height="26"/>
+    <rect x="94" y="64" width="3" height="26"/>
+  </g>
+  <rect x="22" y="44" width="34" height="6" rx="3" fill="#fff" opacity="0.85"/>
+</svg>

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Cardholder
+Comment=Keep your loyalty cards on your phone
+Exec=cardholder
+Icon=@APP_ID@
+Terminal=false
+Type=Application
+Categories=Utility;GTK;
+# Translators: Search terms to find this application. Do NOT translate or localize the semicolons!
+Keywords=loyalty;card;barcode;qr;wallet;membership;voucher;catima;
+StartupNotify=true
+DBusActivatable=false
+X-Purism-FormFactor=Workstation;Mobile;

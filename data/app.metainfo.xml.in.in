@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 woidboy -->
+<component type="desktop-application">
+  <id>@APP_ID@</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>Cardholder</name>
+  <summary>Store your loyalty cards</summary>
+  <description>
+    <p>
+      Cardholder keeps your loyalty, membership and gift cards on your device, so you can
+      leave the plastic at home. Everything stays on your device and works offline.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Shows card barcodes crisp and large, ready to scan at the till</li>
+      <li>Scan barcodes with the camera or from a photo or screenshot</li>
+      <li>13 barcode types, including QR, EAN, Code 128, Aztec, Data Matrix and PDF 417</li>
+      <li>Balances, expiry dates, notes, colours and photos of the card's front and back</li>
+      <li>Groups, favourites and an archive to keep the list tidy</li>
+      <li>Import and export backups compatible with Catima for Android</li>
+    </ul>
+    <p>
+      Cardholder is a GNOME port of Catima and is designed for both Linux phones and desktops.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">@APP_ID@.desktop</launchable>
+  <provides>
+    <binary>cardholder</binary>
+  </provides>
+
+  <developer id="io.github.woidboy">
+    <name translate="no">woidboy</name>
+  </developer>
+
+  <url type="homepage">https://github.com/woidboy/cardholder</url>
+  <url type="bugtracker">https://github.com/woidboy/cardholder/issues</url>
+  <url type="vcs-browser">https://github.com/woidboy/cardholder</url>
+  <url type="translate">https://github.com/woidboy/cardholder/tree/main/po</url>
+
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <keywords>
+    <keyword>loyalty</keyword>
+    <keyword>barcode</keyword>
+    <keyword>wallet</keyword>
+    <keyword>membership</keyword>
+    <keyword>Catima</keyword>
+  </keywords>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#99c1f1</color>
+    <color type="primary" scheme_preference="dark">#1a5fb4</color>
+  </branding>
+
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+
+  <content_rating type="oars-1.1"/>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Your cards at a glance</caption>
+      <image>https://raw.githubusercontent.com/woidboy/cardholder/main/data/screenshots/list.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Barcodes ready to scan</caption>
+      <image>https://raw.githubusercontent.com/woidboy/cardholder/main/data/screenshots/card.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Edit card details</caption>
+      <image>https://raw.githubusercontent.com/woidboy/cardholder/main/data/screenshots/edit.png</image>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="0.1.0" date="2026-12-14">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+
+  <translation type="gettext">cardholder</translation>
+</component>

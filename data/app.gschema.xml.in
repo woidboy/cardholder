@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="cardholder">
+  <schema id="@APP_ID@" path="/@APP_PATH@/">
+    <key name="window-width" type="i">
+      <default>420</default>
+      <summary>Window width</summary>
+    </key>
+    <key name="window-height" type="i">
+      <default>760</default>
+      <summary>Window height</summary>
+    </key>
+    <key name="sort-order" type="s">
+      <choices>
+        <choice value="name"/>
+        <choice value="last-used"/>
+        <choice value="expiry"/>
+      </choices>
+      <default>"name"</default>
+      <summary>Card list sort order</summary>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,32 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.group-chips undershoot.left,
+.group-chips undershoot.right { background: none; }
+
+togglebutton.pill-chip {
+  border-radius: 9999px;
+  padding: 4px 14px;
+  min-height: 24px;
+}
+
+.star { color: @yellow_4; }
+
+row.expired .title { opacity: 0.6; }
+
+.card-image { border-radius: 12px; }
+button.image-button-card { padding: 0; border-radius: 12px; }
+
+.thumb { border-radius: 6px; }
+
+textview.note-view text { background: none; }
+
+.fullscreen-page { background: white; color: black; }
+.fullscreen-page headerbar { background: white; color: black; box-shadow: none; }
+
+.camera-preview { background: black; }
+.scan-guide {
+  border: 3px solid alpha(white, 0.85);
+  border-radius: 16px;
+  box-shadow: 0 0 0 9999px alpha(black, 0.35);
+}
+.scan-hint { padding: 8px 14px; border-radius: 9999px; }
