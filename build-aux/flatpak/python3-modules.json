@@ -6,11 +6,8 @@
     {
       "name": "python3-zxing-cpp",
       "buildsystem": "simple",
-      "build-options": {
-        "env": { "CMAKE_BUILD_PARALLEL_LEVEL": "$FLATPAK_BUILDER_N_JOBS" }
-      },
       "build-commands": [
-        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} zxing-cpp"
+        "CMAKE_BUILD_PARALLEL_LEVEL=${FLATPAK_BUILDER_N_JOBS} pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} zxing-cpp"
       ],
       "sources": [
         {
