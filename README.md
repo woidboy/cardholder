@@ -106,6 +106,10 @@ build-aux/flatpak/ Flatpak manifest + vendored Python modules
 tests/             Unit tests, including Catima's own CSV fixtures
 ```
 
+## Credits
+
+Cardholder was developed with the help of [Claude](https://claude.ai/), an AI assistant by [Anthropic](https://www.anthropic.com/): from the first version and the Flatpak packaging to the Catima backup compatibility, barcode rendering and camera scanning.
+
 ## License
 
 GPL-3.0-or-later, like Catima. Test fixtures in `tests/data` are from the Catima project.
